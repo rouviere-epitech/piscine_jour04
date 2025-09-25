@@ -6,7 +6,7 @@
 ** if positive or null.
 */
 #include <stdio.h>
-void my_isneg(int n)
+void my_swap(int n)
 {
     int c = *b;
 
