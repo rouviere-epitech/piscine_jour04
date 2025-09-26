@@ -6,7 +6,8 @@
 ** if positive or null.
 */
 #include <stdio.h>
-void my_swap(int n)
+#include <unistd.h>
+void my_swap(int *a, int *b)
 {
     int c = *b;
 
