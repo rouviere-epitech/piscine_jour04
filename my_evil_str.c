@@ -6,16 +6,20 @@
 ** if positive or null.
 */
 #include <stdio.h>
-void my_putchar(char c);
+#include <unistd.h>
+//void my_putchar(char c);
 
 char *my_evil_str(char *str)
 {
     int a = 0;
     int i = 0;
     char tempo = 0;
-    for (i = 0; str[i] != '\0'; i++)*
-    int b = i - 1;
-    while (a < d) {
+    int b = 0;
+
+    for (i = 0; str[i] != '\0'; i++) {
+    }
+    b = i - 1;
+    while (a < b) {
         tempo = str[a];
         str[a] = str[b];
         str[b] = tempo;
@@ -24,3 +28,11 @@ char *my_evil_str(char *str)
     }
     return str;
 }
+/*
+int main(void)
+{
+    char str[] = "test";
+
+    printf("%s", my_evil_str(str));
+}
+*/
